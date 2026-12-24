@@ -1,6 +1,6 @@
 <h1 align="center">Trần Thanh Bình</h1>
 <p align="center">
-  <em>Backend Engineer — I build systems that stay correct under pressure.</em>
+  <em>Software Engineer — I build systems that stay correct under pressure.</em>
 </p>
 
 <p align="center">
